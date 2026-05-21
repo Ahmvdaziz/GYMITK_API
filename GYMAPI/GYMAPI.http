@@ -1,0 +1,34 @@
+@GYMAPI_HostAddress = http://localhost:5083
+
+GET {{GYMAPI_HostAddress}}/api/members
+Accept: application/json
+
+###
+
+POST {{GYMAPI_HostAddress}}/api/trainers
+Content-Type: application/json
+
+{
+  "firstName": "Mona",
+  "lastName": "Hassan",
+  "email": "mona.hassan@gym.local",
+  "phoneNumber": "+201000000001",
+  "specialty": "Strength",
+  "hireDate": "2026-05-21",
+  "isActive": true
+}
+
+###
+
+POST {{GYMAPI_HostAddress}}/api/exercises
+Content-Type: application/json
+
+{
+  "name": "Barbell Squat",
+  "muscleGroup": "Legs",
+  "equipment": "Barbell",
+  "instructions": "Brace, descend under control, and drive through the floor.",
+  "isActive": true
+}
+
+###
