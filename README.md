@@ -54,7 +54,7 @@ GYMAPI/
 - **Entity Framework Core** - ORM for database operations
 - **AutoMapper** - Object mapping
 - **FluentValidation** - Data validation
-- **Dependency Injection** - Built-in .NET DI container
+- **Dependency Injection** - Built-in .NET DI containers
 
 ## Getting Started
 
